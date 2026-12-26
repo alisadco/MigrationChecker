@@ -1,0 +1,13 @@
+Problems planted in the new demo site. Each line is the type, then the end of the address.
+
+Description lost | :8082/
+Text lost or changed | :8082/hours
+Title changed | :8082/events
+Broken link | :8082/calendar
+No redirect | :8081/cards
+Form lost | :8082/contact
+Missing page | :8081/history
+Image lost | :8082/study-rooms
+Hidden from search | :8082/volunteer
+Broken image | :8082/team.svg
+Page not linked | :8082/printing

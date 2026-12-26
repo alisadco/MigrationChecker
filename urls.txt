@@ -1,0 +1,8 @@
+# Put your two sites here. Only check sites you own or have permission to test.
+old=https://www.example.com/
+new=https://new.example.com/
+
+# Most pages to visit on each site
+max-pages=50
+# Wait between requests, in milliseconds
+delay-ms=250
